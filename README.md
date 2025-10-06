@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Sangam S. Thapa
 
-<!--
-**sthapa0/sthapa0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity & IT Student | Aspiring Purple Teamer**
 
-Here are some ideas to get you started:
+I’m focused on learning how attacks work and how to stop them.  
+Right now, I’m setting up a small home lab using Kali, pfSense, and Wazuh to practice both offense and defense.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I’m Working On
+- Learning Linux, networking, and Python automation  
+- Doing TryHackMe rooms and blue-team challenges  
+- Writing logs and detections from my own test attacks  
+
+### A Bit About Me
+I’m aiming to get into purple teaming, so I like seeing both sides of security.  
+When I’m not studying, I’m usually gaming, watching anime or researching new projects to help jumpstart my career.
+
+📫 [GitHub](https://github.com/sthapa0) • (LinkedIn coming soon)
